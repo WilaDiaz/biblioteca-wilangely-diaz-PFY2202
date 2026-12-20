@@ -1,0 +1,13 @@
+Cypress | Lecturas para Todos
+2026-12-20T05:20:11.709Z
+passed · limita el catálogo a diez novelas
+passed · distingue las copias agotadas de las disponibles
+passed · vincula las copias prestadas con el lector y sus fechas
+passed · permite ver usuarios sin préstamos y volver
+passed · conserva el género al volver en móvil
+passed · accede desde el directorio al préstamo de la undécima novela
+Aprobadas: 6 de 6
+lines: 96.2%
+statements: 93.25%
+functions: 93.47%
+branches: 85.71%

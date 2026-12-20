@@ -1,0 +1,2 @@
+POST http://127.0.0.1:4382/graphql 200 {"data":{"usuarios":[{"id":0,"nombre":"Camila Rojas","prestamos":[{"libro":0,"inicio":"2026-12-02","devolucion":"2026-12-16"},{"libro":1,"inicio":"202
+GET http://127.0.0.1:4382/api/libros 200 [{"id":0,"titulo":"La casa de los espíritus","autor":"Isabel Allende","genero":"Novela","total":4,"isbn":"9789560001009"},{"id":1,"titulo":"El princip
